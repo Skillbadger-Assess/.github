@@ -125,7 +125,6 @@ Developing tools that help learners evaluate their knowledge, measure progress a
 - Knowledge validation
 - Certificate verification
 
-[Explore Skill Validation →](https://www.skillbadger.in/skill-validation)
 
 </td>
 </tr>
@@ -207,8 +206,6 @@ Evaluate your skills, understand your progress and identify areas for further de
 > Career recommendations are designed to support informed exploration. Your assessment results reflect your current responses and should be considered alongside your personal interests, experience and aspirations.
 >
 > A lower compatibility score does not prevent you from pursuing a career.
-
-[Learn About Our Assessment Methodology →](https://www.skillbadger.in/methodology)
 
 ---
 
@@ -789,7 +786,7 @@ As our public repositories become available, you will be able to:
 
 Contribution guidelines will be available in each public repository when it is released.
 
-[Share Your Ideas →](mailto:support@skillbadger.in?subject=SkillBadger%20Community%20Suggestion)
+[Share Your Ideas →](mailto:hello@skillbadger.in?subject=SkillBadger%20Community%20Suggestion)
 
 ---
 
@@ -831,7 +828,7 @@ flowchart LR
 
 We aim to help institutions create structured opportunities for students to explore careers and develop practical skills.
 
-[Discuss Institutional Partnerships →](mailto:partners@skillbadger.in?subject=SkillBadger%20Institutional%20Partnership)
+[Discuss Institutional Partnerships →](mailto:hello@skillbadger.in?subject=SkillBadger%20Institutional%20Partnership)
 
 ---
 
@@ -846,7 +843,7 @@ Your support can help students discover career opportunities, practise programmi
 It can also help us maintain and release educational tools for the wider open-source community.
 
 <p align="center">
-  <a href="mailto:partners@skillbadger.in?subject=SkillBadger%20Sponsorship%20Enquiry">
+  <a href="mailto:hello@skillbadger.in?subject=SkillBadger%20Sponsorship%20Enquiry">
     <img src="https://img.shields.io/badge/Become_a_Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Become a Sponsor">
   </a>
 </p>
@@ -963,7 +960,7 @@ Your organisation could help support our educational initiatives, open-source de
 </p>
 
 <p align="center">
-  <a href="mailto:partners@skillbadger.in?subject=SkillBadger%20Founding%20Sponsor">
+  <a href="mailto:hello@skillbadger.in?subject=SkillBadger%20Founding%20Sponsor">
     <img src="https://img.shields.io/badge/Your_Organisation_Here-FEDC1D?style=for-the-badge&logoColor=111827" alt="Become a Founding Sponsor">
   </a>
 </p>
@@ -980,7 +977,7 @@ Your organisation could help support our educational initiatives, open-source de
 ### Start a Sponsorship Conversation
 
 <p align="center">
-  <a href="mailto:partners@skillbadger.in?subject=SkillBadger%20Sponsorship%20Enquiry">
+  <a href="mailto:hello@skillbadger.in?subject=SkillBadger%20Sponsorship%20Enquiry">
     <img src="https://img.shields.io/badge/Contact_Our_Team-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Contact Our Team">
   </a>
   <a href="https://github.com/Skillbadger-Assess/.github/issues/new?title=SkillBadger%20Sponsorship%20Enquiry">
@@ -990,7 +987,7 @@ Your organisation could help support our educational initiatives, open-source de
 
 <p align="center">
   <strong>Partnership enquiries</strong><br>
-  <a href="mailto:partners@skillbadger.in">partners@skillbadger.in</a>
+  <a href="mailto:hello@skillbadger.in">hello@skillbadger.in</a>
 </p>
 
 For public GitHub enquiries, share your organisation's name, the initiative you would like to support and a public contact page.
@@ -1007,9 +1004,6 @@ Explore our technical articles, career guidance and educational resources.
 | :--- | :--- |
 | 🌐 SkillBadger Platform | [Visit Website](https://www.skillbadger.in/) |
 | 🧠 Career Self-Assessment | [Start Assessment](https://www.skillbadger.in/) |
-| 📖 Assessment Methodology | [Understand Our Methodology](https://www.skillbadger.in/methodology) |
-| 🗺️ Personalised Learning Paths | [Explore Learning Paths](https://www.skillbadger.in/learning-paths) |
-| 🏆 Skill Validation | [Explore Skill Validation](https://www.skillbadger.in/skill-validation) |
 | 📝 Engineering Blog | [Read Articles](https://www.skillbadger.in/blog) |
 | 👥 About SkillBadger | [Learn More](https://www.skillbadger.in/about) |
 | 🔒 Privacy Policy | [View Privacy Policy](https://www.skillbadger.in/privacy) |
@@ -1064,11 +1058,11 @@ We would love to hear from learners, developers, educators, institutions and pot
 | :--- | :--- |
 | 🌐 Website | [www.skillbadger.in](https://www.skillbadger.in/) |
 | 📝 Engineering Blog | [Read Our Articles](https://www.skillbadger.in/blog) |
-| 💬 General Support | [support@skillbadger.in](mailto:support@skillbadger.in) |
-| ❤️ Sponsorship | [partners@skillbadger.in](mailto:partners@skillbadger.in) |
-| 🏫 College Partnerships | [partners@skillbadger.in](mailto:partners@skillbadger.in) |
-| 🔒 Privacy | [privacy@skillbadger.in](mailto:privacy@skillbadger.in) |
-| ⚖️ Legal | [legal@skillbadger.in](mailto:legal@skillbadger.in) |
+| 💬 General Support | [hello@skillbadger.in](mailto:hello@skillbadger.in) |
+| ❤️ Sponsorship | [hello@skillbadger.in](mailto:hello@skillbadger.in) |
+| 🏫 College Partnerships | [hello@skillbadger.in](mailto:hello@skillbadger.in) |
+| 🔒 Privacy | [hello@skillbadger.in](mailto:hello@skillbadger.in) |
+| ⚖️ Legal | [hello@skillbadger.in](mailto:hello@skillbadger.in) |
 | 💻 GitHub | [Skillbadger-Assess](https://github.com/Skillbadger-Assess) |
 
 ---
