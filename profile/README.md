@@ -1,102 +1,452 @@
 <h1 align="center">SkillBadger</h1>
 
 <p align="center">
-  <strong>Discover your strengths. Explore three career paths. Decide what to learn next.</strong>
+  <strong>Discover your strengths. Explore your career options. Build practical skills.</strong>
 </p>
 
 <p align="center">
-  <a href="https://skillbadger.in/">Start your self-assessment</a> ·
-  <a href="#how-skillbadger-works">How it works</a> ·
-  <a href="#career-paths">Career paths</a> ·
+  AI-assisted career discovery, personalised learning and hands-on technical education.
+</p>
+
+<p align="center">
+  <a href="https://www.skillbadger.in/"><strong>Visit SkillBadger</strong></a> ·
+  <a href="https://www.skillbadger.in/methodology">Assessment Methodology</a> ·
+  <a href="https://www.skillbadger.in/learning-paths">Learning Paths</a> ·
+  <a href="https://www.skillbadger.in/blog">Engineering Blog</a> ·
   <a href="#sponsor-skillbadger"><strong>Sponsor SkillBadger</strong></a>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Career%20Assessment-50%20Questions-FEDC1D?style=flat-square&labelColor=111827" alt="50 Assessment Questions">
+  <img src="https://img.shields.io/badge/Career%20Paths-9-FEDC1D?style=flat-square&labelColor=111827" alt="9 Career Paths">
+  <img src="https://img.shields.io/badge/Career%20Matches-Top%203-FEDC1D?style=flat-square&labelColor=111827" alt="Top 3 Career Matches">
+  <img src="https://img.shields.io/badge/Coding%20Labs-6%20Languages-FEDC1D?style=flat-square&labelColor=111827" alt="6 Programming Languages">
+</p>
+
 ---
 
-SkillBadger helps students, recent graduates, career switchers and working professionals choose a direction in technology. Our AI-assisted career assessment connects the kinds of work you enjoy with roles you can explore and skills you can practise.
+## About SkillBadger
 
-**Should I learn Python, start designing interfaces or explore cloud computing?** Before you commit to a course, SkillBadger helps you compare what people actually do in each role.
+SkillBadger is a career discovery and learning platform that helps students, recent graduates, career switchers and working professionals find their direction in technology.
 
-## How SkillBadger works
+We bring together career assessment, personalised recommendations, structured learning, interactive coding exercises and skill validation within one learning experience.
 
-1. **Answer 50 questions.** Reflect on how you solve problems, work with others and learn new things. The assessment draws on the RIASEC career interest framework.
-2. **Compare three suggested careers.** Explore how each role relates to your answers. Use the fit scores and explanations to compare your strengths with areas you may want to develop.
-3. **Choose a direction.** Consider the work you would enjoy doing regularly, the skills you want to build and your own goals.
-4. **Build a foundation.** Work through lessons and quizzes on core technical and professional skills. Use your progress to decide what to review next.
+**Should I learn Python, become a cloud engineer, explore artificial intelligence or start designing digital products?**
 
-> **How to read your results**  
-> Your suggestions reflect the answers you give today. They may differ from how you see yourself. A lower fit score still leaves that career open to you. Try a small task in the role before deciding.
+Choosing a career can be difficult when you have limited exposure to the work involved. SkillBadger helps you understand your interests, explore suitable career opportunities and experience practical tasks before committing to a learning path.
 
-## Career paths
+Our mission is to make career guidance and practical technology education more accessible, understandable and actionable.
 
-Here is a practical way to compare roles. Pick two tasks that sound interesting, try each one and notice which you want to keep working on.
+<p align="center">
+  <a href="https://www.skillbadger.in/"><strong>Start Your Career Self-Assessment →</strong></a>
+</p>
 
-| Career path | A first task to try |
+---
+
+## How SkillBadger Works
+
+### 1. Discover Your Strengths
+
+Complete a 50-question self-assessment designed to explore your interests, working preferences, problem-solving approaches and learning tendencies.
+
+Our assessment methodology draws on the RIASEC career interest framework and additional cognitive dimensions.
+
+### 2. Explore Your Top Three Career Matches
+
+Receive three personalised career recommendations based on your assessment responses.
+
+Explore:
+
+- Career compatibility and fit scores
+- Personal strengths and development areas
+- Responsibilities associated with each role
+- Relevant technical and professional skills
+- Suggested learning directions
+
+### 3. Build Your Foundation
+
+Develop essential computing, programming and professional skills through structured lessons, interactive quizzes and practical exercises.
+
+### 4. Follow Your Career Roadmap
+
+Choose a career direction and progress through organised modules, submodules, lessons and learning checkpoints.
+
+### 5. Practise and Validate Your Skills
+
+Apply what you learn through coding exercises, practical activities and skill assessments. Track your progress and identify areas that need further practice.
+
+> **Understanding your results**
+>
+> Your career recommendations reflect the answers you provide today. They are intended to support informed career exploration. A lower compatibility score does not prevent you from pursuing a career. Your interests, experience, circumstances and personal goals remain important.
+
+[Explore Our Assessment Methodology →](https://www.skillbadger.in/methodology)
+
+---
+
+## Career Paths
+
+SkillBadger helps learners explore nine career directions across technology, design and business.
+
+| Career Path | What You Could Explore | A First Project to Try |
+| :--- | :--- | :--- |
+| **Full Stack Developer** | Frontend, backend, databases and APIs | Build a personal study planner |
+| **DevOps Engineer** | Automation, CI/CD and deployment | Create an automated project build pipeline |
+| **Cloud Engineer** | Cloud infrastructure, networking and storage | Design a cloud-hosted portfolio website |
+| **AI Engineer** | Machine learning, AI applications and model evaluation | Build a simple text classification application |
+| **Data Analyst** | Data cleaning, SQL, visualisation and reporting | Create a student performance dashboard |
+| **Cybersecurity Engineer** | Security fundamentals, access control and risk management | Review permissions in a sample application |
+| **UI/UX Designer** | User research, wireframing and interface design | Redesign a course registration experience |
+| **Digital Marketing Specialist** | SEO, content strategy and campaign analytics | Plan a digital campaign for a learning workshop |
+| **Business Analyst** | Requirements gathering, process analysis and documentation | Document requirements for a student management system |
+
+**Try a simple career discovery exercise.**
+
+Choose two roles that interest you. Spend some time on a small task from each role and notice which activity you would enjoy exploring further.
+
+[Explore Learning Paths →](https://www.skillbadger.in/learning-paths)
+
+---
+
+## Learning and Development
+
+### Foundation Learning Programme
+
+Our foundation curriculum introduces the essential skills learners need before progressing towards specialised technology careers.
+
+| Learning Area | Topics Covered |
 | :--- | :--- |
-| **Full Stack Developer** | Build a study planner that saves tasks and marks them complete. |
-| **DevOps Engineer** | Set up an automated check that runs whenever you update a project. |
-| **Cloud Engineer** | Sketch how a website stores files and serves them to visitors. |
-| **AI Engineer** | Test how well a model sorts sample questions into topics. |
-| **Data Analyst** | Use a spreadsheet to find which lessons learners revisit most often. |
-| **Cybersecurity Engineer** | Review a sample app’s permissions and identify unnecessary access. |
-| **UI/UX Designer** | Redesign a confusing sign-up form and ask a friend to try it. |
-| **Digital Marketing Specialist** | Plan a search campaign for a beginner programming workshop. |
-| **Business Analyst** | Turn a student’s course registration problem into clear requirements. |
+| **Computer Fundamentals** | Computer architecture, operating systems and digital literacy |
+| **Programming Fundamentals** | Programming concepts, logic and problem solving |
+| **Data Structures and Algorithms** | Data organisation, algorithms and computational thinking |
+| **Database Fundamentals** | SQL, relational databases and data management |
+| **Version Control** | Git, GitHub and collaborative development |
+| **Web Development** | HTML, CSS, JavaScript and web fundamentals |
+| **Application Development** | APIs, application architecture and integration |
+| **Linux Fundamentals** | Command-line operations and operating system concepts |
+| **Cloud Computing** | Cloud services, infrastructure and deployment concepts |
+| **Cybersecurity Awareness** | Digital safety, privacy and secure development practices |
+| **Artificial Intelligence** | AI fundamentals and generative AI literacy |
+| **Professional Skills** | Communication, teamwork and workplace readiness |
 
-## Learning and development
+### Interactive Learning Experience
 
-Our foundation curriculum groups 14 topics into four areas.
+Our learning platform combines multiple ways of developing and applying knowledge.
 
-| Area | Topics |
+- Structured career-specific learning paths
+- Interactive lessons and technical explanations
+- Browser-based coding exercises
+- Module-level quizzes and assessments
+- Visual learning roadmaps
+- Learning progress and activity tracking
+- Achievement badges and experience points
+- Career and skill development reports
+
+---
+
+## Browser-Based Coding Labs
+
+We are rolling out an interactive coding environment that enables learners to write, execute and experiment with code directly in their browser.
+
+Learners can practise programming without installing a complete local development environment.
+
+### Supported Language Runtimes
+
+| Language | Execution Technology | Learning Experience |
+| :--- | :--- | :--- |
+| **HTML** | Browser rendering engine | Live webpage preview |
+| **CSS** | Browser styling engine | Interactive visual styling |
+| **JavaScript** | JavaScript engine and Web Workers | Console output and interactive applications |
+| **Python** | Pyodide and WebAssembly | Programming exercises and standard input |
+| **Java** | TeaVM and WebAssembly | Java programming and compilation |
+| **C** | Clang, WASI and WebAssembly | C programming and compilation |
+
+### Coding Workspace
+
+- Monaco code editor
+- Syntax highlighting
+- Resizable editor and output panels
+- Multiple-file editing
+- Starter code and exercise instructions
+- Expected output and learning hints
+- Browser-based execution
+- Local draft recovery
+- Expandable coding workspace
+- Responsive desktop and mobile layouts
+- Learning progress integration
+
+The coding labs are designed for learning, experimentation and practice.
+
+---
+
+## Our Engineering Focus
+
+SkillBadger brings together education technology, browser-based computing, artificial intelligence and cloud infrastructure.
+
+We are particularly interested in developing reusable solutions for:
+
+- Career discovery and assessment systems
+- Personalised learning experiences
+- Browser-based programming environments
+- Interactive curriculum visualisation
+- Technical content verification
+- Accessible educational interfaces
+- Learning engagement and gamification
+- Scalable educational infrastructure
+
+### Technology Stack
+
+| Area | Technologies |
 | :--- | :--- |
-| Computing and problem solving | Computer fundamentals, programming, problem solving, data structures and algorithms |
-| Building applications | SQL, Git and GitHub, web fundamentals, APIs |
-| Systems and emerging technology | Linux, cloud computing, cybersecurity awareness, AI and generative AI literacy |
-| Working with others | Communication and professional skills |
+| **Frontend** | React, TypeScript, Vite |
+| **User Interface** | Tailwind CSS, shadcn/ui, Lucide |
+| **Backend** | Cloudflare Workers, Hono |
+| **Database** | Cloudflare D1, SQLite, Drizzle ORM |
+| **Storage and Caching** | Cloudflare R2, KV |
+| **Distributed Services** | Durable Objects, Workers Workflows |
+| **Artificial Intelligence** | Cloudflare Workers AI and AI-assisted processing |
+| **Code Editor** | Monaco Editor |
+| **Browser Computing** | WebAssembly, Web Workers, Pyodide, TeaVM, Clang |
+| **Testing** | Vitest, Playwright |
+| **CI/CD** | GitHub Actions, Wrangler |
 
-### What we plan to build next
+---
 
-- **Browser coding labs** where learners can practise HTML, CSS, JavaScript, Python, Java and C without installing a local development environment.
-- **Career-specific roadmaps** that connect lessons to projects, checkpoints and practical skills.
-- **Career readiness reports** that summarise progress and suggest what to practise next.
-- **Campus programmes** that help colleges run guided assessment sessions and identify common learning needs across a group.
+## Open Source and Community
+
+We believe developers and educators should be able to build interactive learning experiences without having to develop every component from scratch.
+
+We plan to release selected educational tools, reusable libraries, developer utilities and learning resources through this GitHub organisation.
+
+### Planned Open-Source Projects
+
+| Project | Purpose | Status |
+| :--- | :--- | :--- |
+| **SkillBadger CodeLab** | Embeddable browser-based coding playground supporting multiple languages | Planned |
+| **SkillBadger Roadmap** | Interactive learning roadmaps with prerequisites and progress tracking | Planned |
+| **SkillBadger DocCheck** | Technical documentation review and example validation tools | Planned |
+| **SkillBadger Assess** | Configurable assessment and quiz components | Planned |
+| **SkillBadger LearnKit** | Reusable React course player and learning components | Planned |
+| **SkillBadger Rewards** | Gamification components for XP, badges, streaks and achievements | Planned |
+| **SkillBadger SiteCheck** | Automated SEO and website quality auditing tools | Planned |
+| **SkillBadger TerminalLab** | Interactive command-line learning simulator | Planned |
+| **SkillBadger Verify** | Digital certificate generation and verification utilities | Planned |
+
+These are proposed public projects based on components and engineering work within the SkillBadger ecosystem. Project names, release scope and schedules may change as development progresses.
+
+Each public release will include its own:
+
+- Source code
+- Installation instructions
+- Usage examples
+- Documentation
+- Open-source licence
+- Contribution guidelines
+- Issue reporting process
+
+### Our Open-Source Principles
+
+We aim to make selected educational technologies reusable, transparent and community-driven while protecting learner privacy and the integrity of our assessment platform.
+
+The SkillBadger application, proprietary assessment questions, scoring methods, career recommendation algorithms, private learning content and individual learner information remain private.
+
+---
+
+## Product Roadmap
+
+We are continuously improving the SkillBadger learning experience.
+
+| Initiative | Focus |
+| :--- | :--- |
+| **Career Assessment** | Improve assessment explanations and career exploration |
+| **Personalised Learning** | Expand career-specific curricula and practical projects |
+| **Coding Labs** | Improve runtime reliability, language support and exercise coverage |
+| **Skill Validation** | Develop practical assessments and clearer skill verification |
+| **Career Readiness Reports** | Help learners understand their progress and identify skill gaps |
+| **Project-Based Learning** | Connect technical concepts with practical development projects |
+| **College Programmes** | Support guided assessments and institutional learning initiatives |
+| **Accessibility** | Improve keyboard navigation, responsive layouts and inclusive learning |
+| **Regional Languages** | Explore multilingual learning resources |
+| **Open-Source Development** | Publish reusable educational tools and developer libraries |
+
+---
+
+## For Students, Educators and Institutions
+
+### Students and Career Switchers
+
+- Discover career opportunities aligned with your interests.
+- Understand the skills required for different technology roles.
+- Build foundational knowledge before specialising.
+- Practise programming through interactive exercises.
+- Track your learning progress.
+
+### Educators and Trainers
+
+- Suggest practical learning exercises.
+- Contribute subject knowledge and technical reviews.
+- Help improve curriculum quality.
+- Explore interactive teaching tools.
+- Participate in educational workshops.
+
+### Colleges and Universities
+
+- Organise guided career assessment programmes.
+- Help students explore technology career opportunities.
+- Identify common learning needs across student groups.
+- Introduce practical programming and professional skills.
+- Collaborate on career readiness initiatives.
+
+[Discuss Institutional Partnerships →](mailto:partners@skillbadger.in?subject=SkillBadger%20Institutional%20Partnership)
+
+---
 
 ## Sponsor SkillBadger
 
-**We welcome founding sponsors, education partners and technology providers.** Help a student explore a career before paying for a course, or help a college give an entire class its first hands-on programming experience.
+### Help make career discovery and practical technology education more accessible.
 
-| Support an initiative | How you can help | What we could report |
+We welcome founding sponsors, education partners, technology companies, developer communities and institutions that share our vision.
+
+Your support can help students explore careers, gain hands-on programming experience and access learning resources that might otherwise be difficult to obtain.
+
+### Sponsorship Opportunities
+
+| Initiative | How You Can Support | Potential Impact |
 | :--- | :--- | :--- |
-| Student access | Fund a guided career assessment programme for a college cohort. | Participation and completion counts |
-| Coding labs | Provide cloud credits, developer tools or engineering mentorship. | Exercises released and practice sessions completed |
-| Learning resources | Fund original lessons or contribute expert reviews. | Modules published and reviewed |
-| Inclusive learning | Support accessibility testing or regional language translations. | Accessibility improvements and translated lessons |
+| **Student Access** | Sponsor guided career assessment programmes | More students can explore career opportunities |
+| **Browser Coding Labs** | Provide cloud credits, developer tools or engineering expertise | More accessible programming exercises |
+| **Open-Source Development** | Fund reusable educational libraries and developer tools | More resources for educators and developers |
+| **Learning Resources** | Support original lessons, exercises and expert reviews | Improved educational content |
+| **Campus Programmes** | Sponsor workshops and college learning initiatives | Hands-on experience for student cohorts |
+| **Inclusive Education** | Support accessibility testing and regional translations | Improved access for diverse learners |
+| **Infrastructure** | Provide hosting, storage, monitoring or computing resources | Improved platform reliability and scalability |
+| **Technical Mentorship** | Contribute engineering knowledge and educational guidance | Greater exposure to industry practices |
 
-### Example partnership
+### Example Partnership
 
-A college and a sponsor could run a **career discovery workshop** together. Students complete an assessment, compare their suggested roles and try a short task in a field that interests them. Each learner leaves with one skill to practise and a project to start. The sponsor could receive an aggregate summary of attendance, completion and voluntary feedback.
+A college and a sponsor could organise a **Career Discovery and Coding Workshop**.
 
-We agree on scope, recognition and reporting with each partner before the programme begins. Recognition may include a public acknowledgement, a logo on the programme page or a jointly hosted workshop.
+During the programme, students could:
 
-**Learner privacy and independence come first.** Sponsorship gives partners no access to individual responses, personal reports or private source code. Sponsors have no influence over career recommendations.
+1. Complete their career self-assessment.
+2. Explore their top three recommended career paths.
+3. Understand the skills required for each role.
+4. Participate in a guided programming exercise.
+5. Create a personal learning plan.
+6. Identify a practical project to begin.
 
-### Start a sponsorship conversation
+Sponsors could receive an aggregate programme summary covering participation, completion, exercises delivered and voluntary feedback.
 
-[Open a public sponsorship enquiry on GitHub](https://github.com/Skillbadger-Assess/.github/issues/new?title=SkillBadger%20sponsorship%20enquiry)
+### Sponsor Recognition
 
-Share your organisation’s name, the initiative you would like to support and a public contact page. Please keep budgets, private contact details and learner information out of public issues.
+Depending on the agreed partnership, recognition may include:
+
+- Acknowledgement on our website or GitHub organisation profile.
+- Sponsor logos on supported programme pages.
+- Recognition in relevant open-source repositories.
+- Jointly organised educational workshops.
+- Community and technical knowledge-sharing sessions.
+- Aggregate educational impact reports.
+
+All partnership scope, recognition and reporting arrangements will be agreed before the programme begins.
+
+> **Learner privacy and independence come first.**
+>
+> Sponsorship provides no access to individual assessment responses, personal career reports, private learner information or proprietary source code. Sponsors have no influence over assessment scores or career recommendations.
+
+### Become a Sponsor
+
+<p align="center">
+  <a href="mailto:partners@skillbadger.in?subject=SkillBadger%20Sponsorship%20Enquiry">
+    <img src="https://img.shields.io/badge/Sponsor%20SkillBadger-FEDC1D?style=for-the-badge&logo=githubsponsors&logoColor=111827" alt="Sponsor SkillBadger">
+  </a>
+  <a href="https://github.com/Skillbadger-Assess/.github/issues/new?title=SkillBadger%20sponsorship%20enquiry">
+    <img src="https://img.shields.io/badge/Open%20a%20Sponsorship%20Enquiry-111827?style=for-the-badge&logo=github&logoColor=white" alt="Open a Sponsorship Enquiry">
+  </a>
+</p>
+
+For private partnership discussions, contact **[partners@skillbadger.in](mailto:partners@skillbadger.in)**.
+
+For public GitHub enquiries, share your organisation's name, the initiative you would like to support and a public contact page.
+
+Please keep budgets, confidential business information, private contact details and learner information out of public issues.
 
 ---
 
-## Open source and community
+## Contributing to SkillBadger
 
-We plan to release selected practice exercises, learning resources and reusable educational tools here on GitHub. Each public release will include its own licence and contribution guidance. The SkillBadger application, assessment question bank and scoring methods remain private.
+We welcome people who are passionate about education, technology and open-source development.
 
-Educators can suggest practical exercises, developers can help review future tools and learners can tell us where an explanation needs a clearer example.
+### Developers
+
+- Suggest reusable educational components.
+- Help review future open-source releases.
+- Improve browser compatibility and accessibility.
+- Contribute tests, documentation and examples.
+- Share ideas for developer tools.
+
+### Educators and Industry Professionals
+
+- Suggest practical exercises and project ideas.
+- Review technical explanations.
+- Recommend industry-relevant learning outcomes.
+- Support educational workshops and mentorship.
+
+### Students and Learners
+
+- Share feedback about your learning experience.
+- Suggest topics that need clearer explanations.
+- Recommend beginner-friendly project ideas.
+- Help identify accessibility and usability improvements.
+
+Contribution instructions will be available in each public repository as projects are released.
+
+---
+
+## Knowledge and Resources
+
+Explore our technical articles, career guidance and educational resources.
+
+| Resource | Link |
+| :--- | :--- |
+| SkillBadger Platform | [Visit Website](https://www.skillbadger.in/) |
+| Career Self-Assessment | [Start Assessment](https://www.skillbadger.in/) |
+| Assessment Methodology | [Understand the Methodology](https://www.skillbadger.in/methodology) |
+| Personalised Learning Paths | [Explore Learning Paths](https://www.skillbadger.in/learning-paths) |
+| Skill Validation | [Explore Skill Validation](https://www.skillbadger.in/skill-validation) |
+| Engineering and Career Blog | [Read Articles](https://www.skillbadger.in/blog) |
+| About SkillBadger | [Learn More](https://www.skillbadger.in/about) |
+| Privacy Policy | [View Privacy Policy](https://www.skillbadger.in/privacy) |
+| Terms of Service | [View Terms](https://www.skillbadger.in/terms) |
+
+---
+
+## Connect With Us
+
+| Enquiry | Contact |
+| :--- | :--- |
+| General Support | [support@skillbadger.in](mailto:support@skillbadger.in) |
+| Sponsorship and Partnerships | [partners@skillbadger.in](mailto:partners@skillbadger.in) |
+| College and Institutional Programmes | [partners@skillbadger.in](mailto:partners@skillbadger.in) |
+| Privacy Enquiries | [privacy@skillbadger.in](mailto:privacy@skillbadger.in) |
+| Legal Enquiries | [legal@skillbadger.in](mailto:legal@skillbadger.in) |
+
+---
 
 <p align="center">
-  <strong>What would you like to try first?</strong><br>
-  <a href="https://skillbadger.in/">Explore SkillBadger</a> ·
-  <a href="https://skillbadger.in/blog">Read the blog</a> ·
-  <a href="#sponsor-skillbadger">Support a learning programme</a>
+  <strong>Discover your potential. Build your skills. Shape your future.</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.skillbadger.in/"><strong>Explore SkillBadger</strong></a> ·
+  <a href="https://www.skillbadger.in/blog">Read Our Blog</a> ·
+  <a href="#open-source-and-community">Explore Our Open-Source Plans</a> ·
+  <a href="#sponsor-skillbadger">Become a Sponsor</a>
+</p>
+
+<p align="center">
+  Built for learners, educators and the developer community.
+</p>
+
+<p align="center">
+  <sub>© 2026 SkillBadger. All rights reserved unless otherwise specified by an individual repository's licence.</sub>
 </p>
