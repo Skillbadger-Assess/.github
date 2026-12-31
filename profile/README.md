@@ -1,4 +1,4 @@
-<h1 align="center">🦡 SkillBadger</h1>
+<h1 align="center">SkillBadger</h1>
 
 <p align="center">
   <strong>Discover your strengths. Explore three career paths. Decide what to learn next.</strong>
