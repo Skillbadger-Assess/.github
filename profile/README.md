@@ -34,7 +34,7 @@ We plan to share six projects that developers and educators can use in their own
 | --- | --- |
 | **CodeLab** | A programming lesson where learners can edit and run an example. |
 | **Roadmap** | A visual learning path with prerequisites and milestones. |
-| **Assess** | A quiz that lets learners review answers and track progress. |
+| **Quiz** | A quiz that lets learners review answers and track progress. |
 | **LearnKit** | A course that connects lessons, practice activities and quizzes. |
 | **Rewards** | A progress view that celebrates milestones and learning streaks. |
 | **DocCheck** | A review process that flags inconsistencies in tutorials and code examples. |
