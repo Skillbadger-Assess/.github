@@ -20,7 +20,7 @@ We plan to publish reusable projects for developers and educators who build lear
 | --- | --- |
 | CodeLab | Add interactive coding exercises to a lesson. |
 | Roadmap | Show learners which topics to study and in what order. |
-| Assess | Create quizzes with clear navigation and progress indicators. |
+| Quizzes | Create quizzes with clear navigation and progress indicators. |
 | LearnKit | Organise lessons into courses and track learning progress. |
 | Rewards | Recognise milestones with badges and activity streaks. |
 | DocCheck | Check technical tutorials for inconsistent examples and instructions. |
