@@ -38,11 +38,11 @@ We’re planning 11 open-source projects for learners, educators and developers.
 | **LearnKit** | `learnkit` | Build a learning platform with modular course components and a course player. |
 | **DocCheck** | `doccheck` | Review documentation and blog posts with AI assistance. |
 | **Blog & Content CMS** | `content-cms` | Manage content, publishing workflows and SEO in a headless CMS. |
-| **Certify** | To be announced | Generate certificates, issue digital credentials and verify them with QR codes. |
-| **ProgressKit** | To be announced | Track learning progress and streaks, and visualise activity with heatmaps. |
-| **CourseBuilder** | To be announced | Organise curricula and lessons with a drag-and-drop editor. |
-| **CodeReview** | To be announced | Review GitHub pull requests with AI assistance. |
-| **ResumeCheck** | To be announced | Get feedback on résumé structure and how clearly it presents your skills. |
+| **Certify** | certify | Generate certificates, issue digital credentials and verify them with QR codes. |
+| **ProgressKit** | progresskit | Track learning progress and streaks, and visualise activity with heatmaps. |
+| **CourseBuilder** | coursebuilder | Organise curricula and lessons with a drag-and-drop editor. |
+| **CodeReview** | codereview | Review GitHub pull requests with AI assistance. |
+| **ResumeCheck** | resumecheck | Get feedback on résumé structure and how clearly it presents your skills. |
 
 ## Get involved
 
