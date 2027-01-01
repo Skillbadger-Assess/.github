@@ -1,48 +1,80 @@
-# SkillBadger
+<p align="center">
+  <a href="https://www.skillbadger.in/">
+    <img src="https://avatars.githubusercontent.com/u/306111483?v=4" width="88" height="88" alt="SkillBadger">
+  </a>
+</p>
 
-**Explore tech careers and practise the skills they require.**
+<h1 align="center">SkillBadger</h1>
 
-SkillBadger helps students, recent graduates and professionals choose a career path and decide what to learn next. Our AI-assisted learning platform combines career self-assessment, personalised roadmaps and hands-on coding practice.
+<p align="center">
+  <strong>Explore tech careers. Choose a path. Practise the skills it takes.</strong>
+</p>
 
-[Explore SkillBadger](https://www.skillbadger.in/) · [View repositories](https://github.com/orgs/Skillbadger-Assess/repositories) · [Get involved](#get-involved) · [Partner with us](#partnerships-and-sponsorship)
+<p align="center">
+  <a href="https://www.skillbadger.in/"><strong>Website</strong></a> ·
+  <a href="#open-source-projects">Open source</a> ·
+  <a href="#get-involved">Community</a> ·
+  <a href="#education-partnerships">Education partners</a> ·
+  <a href="#sponsor-skillbadger">Sponsorship</a>
+</p>
 
-## How SkillBadger helps learners
+## About SkillBadger
 
-1. **Discover your strengths.** Answer 50 questions about your interests and how you approach different tasks.
-2. **Compare career paths.** Explore three suggested roles based on your responses. Use them as starting points for your own research.
-3. **Build practical skills.** Choose a path, follow a learning roadmap and practise with coding exercises in your browser.
+SkillBadger is an AI-assisted career assessment and learning platform for students, recent graduates and professionals exploring a career change.
 
-## Open-source plans
+We help learners answer two questions. **Which tech roles fit my interests? What should I practise first?**
 
-We plan to publish reusable projects for developers and educators who build learning experiences. These projects are still in planning.
+## What we build
 
-| Project | What it will help people do |
+- **Career self-assessment.** Answer 50 questions about your interests and how you approach tasks. Compare three suggested career paths and decide which one to explore.
+- **Learning roadmaps.** See which foundations to learn first and how they connect to the skills your chosen role requires.
+- **Coding labs.** Write code in your browser, run it and see how the result changes as you experiment.
+
+[Start your career self-assessment →](https://www.skillbadger.in/)
+
+## Open source projects
+
+We plan to share six projects that developers and educators can use in their own learning communities. **All six are in planning.** We’ll add repository links here as each project becomes available.
+
+| Project | What you could build |
 | --- | --- |
-| CodeLab | Add interactive coding exercises to a lesson. |
-| Roadmap | Show learners which topics to study and in what order. |
-| Quizzes | Create quizzes with clear navigation and progress indicators. |
-| LearnKit | Organise lessons into courses and track learning progress. |
-| Rewards | Recognise milestones with badges and activity streaks. |
-| DocCheck | Check technical tutorials for inconsistent examples and instructions. |
+| **CodeLab** | A programming lesson where learners can edit and run an example. |
+| **Roadmap** | A visual learning path with prerequisites and milestones. |
+| **Assess** | A quiz that lets learners review answers and track progress. |
+| **LearnKit** | A course that connects lessons, practice activities and quizzes. |
+| **Rewards** | A progress view that celebrates milestones and learning streaks. |
+| **DocCheck** | A review process that flags inconsistencies in tutorials and code examples. |
 
 ## Get involved
 
-**Which project would you use first?** [Send us your idea](mailto:hello@skillbadger.in?subject=SkillBadger%20project%20idea) and tell us who it would help, what they are trying to do and where they get stuck.
+**Which project would you use first?** [Share your idea](mailto:hello@skillbadger.in?subject=SkillBadger%20project%20feedback) and tell us who it would help.
 
-- **Developers** can suggest a use case or volunteer to test an early release.
-- **Educators** can propose a classroom activity or share an original exercise.
-- **Learners** can tell us which topic they would like to practise and what makes it difficult.
+- **Developers** can propose a use case or volunteer to test an early release.
+- **Educators** can suggest an original exercise or a classroom activity.
+- **Learners** can describe a topic they find difficult and the kind of practice that would help.
 
-Follow [SkillBadger on GitHub](https://github.com/Skillbadger-Assess) for new repositories. When a project launches, check its licence and contribution guide before submitting a pull request.
+When a project launches, check its contribution guide for beginner-friendly issues, instructions for creating a fork and steps for submitting a pull request.
 
-## Partnerships and sponsorship
+## Education partnerships
 
-We welcome colleges, developer communities and sponsors interested in supporting practical technology education. Partners can host a coding workshop, mentor first-time contributors or fund the creation of free learning resources.
+We welcome colleges, universities and student clubs interested in running career exploration sessions and coding workshops. A session could pair a career discussion with a short exercise so students can try a task from a role they’re considering.
 
-[Contact the SkillBadger team](mailto:hello@skillbadger.in?subject=SkillBadger%20partnership) with the audience you want to reach and the support you can offer.
+[Propose a workshop](mailto:hello@skillbadger.in?subject=SkillBadger%20workshop) with your learning goals, group size and preferred dates.
 
-Sponsorship gives no access to individual learner information and no influence over career recommendations.
+## Sponsor SkillBadger
 
-## Privacy and responsible reporting
+Help us make practical technology education more accessible. We welcome founding sponsors who can fund free learning materials, support a student workshop or provide mentors for first-time contributors.
 
-Please keep personal information and assessment results out of public issues. To report a privacy or security concern, email [hello@skillbadger.in](mailto:hello@skillbadger.in) privately with a brief description.
+We can agree on a specific activity, how to recognise your support and which participation figures to share in an aggregate report.
+
+**[Discuss sponsorship with our team →](mailto:hello@skillbadger.in?subject=SkillBadger%20sponsorship)**
+
+## Privacy and independence
+
+Sponsors have no access to individual learner data and no influence over assessment results or career recommendations.
+
+Please keep personal information and assessment reports out of public issues. Send privacy or security concerns [directly to our team](mailto:hello@skillbadger.in?subject=Private%20enquiry).
+
+## Connect with us
+
+[Visit SkillBadger](https://www.skillbadger.in/) · [Follow us on GitHub](https://github.com/Skillbadger-Assess) · [Email hello@skillbadger.in](mailto:hello@skillbadger.in)
