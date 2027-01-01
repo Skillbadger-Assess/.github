@@ -28,16 +28,21 @@ We help learners answer two questions. **Which tech roles fit my interests? What
 
 ## Open source projects
 
-We plan to share six projects that developers and educators can use in their own learning communities. **All six are in planning.** We’ll add repository links here as each project becomes available.
+We’re planning 11 open-source projects for learners, educators and developers. We’ll link each repository here when it becomes public.
 
-| Project | What you could build |
-| --- | --- |
-| **CodeLab** | A programming lesson where learners can edit and run an example. |
-| **Roadmap** | A visual learning path with prerequisites and milestones. |
-| **Quiz** | A quiz that lets learners review answers and track progress. |
-| **LearnKit** | A course that connects lessons, practice activities and quizzes. |
-| **Rewards** | A progress view that celebrates milestones and learning streaks. |
-| **DocCheck** | A review process that flags inconsistencies in tutorials and code examples. |
+| Project | Planned repository | Purpose |
+| --- | --- | --- |
+| **CodeLab** | `codelab` | Write and run code in a browser with support for six languages. |
+| **Roadmap** | `roadmap` | Explore interactive learning paths for technologies and careers. |
+| **Quiz** | `quiz` | Build quizzes, manage question banks and set time limits for assessments. |
+| **LearnKit** | `learnkit` | Build a learning platform with modular course components and a course player. |
+| **DocCheck** | `doccheck` | Review documentation and blog posts with AI assistance. |
+| **Blog & Content CMS** | `content-cms` | Manage content, publishing workflows and SEO in a headless CMS. |
+| **Certify** | To be announced | Generate certificates, issue digital credentials and verify them with QR codes. |
+| **ProgressKit** | To be announced | Track learning progress and streaks, and visualise activity with heatmaps. |
+| **CourseBuilder** | To be announced | Organise curricula and lessons with a drag-and-drop editor. |
+| **CodeReview** | To be announced | Review GitHub pull requests with AI assistance. |
+| **ResumeCheck** | To be announced | Get feedback on résumé structure and how clearly it presents your skills. |
 
 ## Get involved
 
