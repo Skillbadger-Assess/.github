@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://www.skillbadger.in/">
-    <img src="https://avatars.githubusercontent.com/u/306111483?v=4" width="88" height="88" alt="SkillBadger">
-  </a>
-</p>
-
 <h1 align="center">SkillBadger</h1>
 
 <p align="center">
