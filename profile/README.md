@@ -71,4 +71,4 @@ Please keep personal information and assessment reports out of public issues. Se
 
 ## Connect with us
 
-[Visit SkillBadger](https://www.skillbadger.in/) · [Follow us on GitHub](https://github.com/Skillbadger-Assess) · [Email hello@skillbadger.in](mailto:hello@skillbadger.in)
+[Visit SkillBadger](https://www.skillbadger.in/) · [Follow us on GitHub](https://github.com/Skillbadger-Assess) · [Email](mailto:hello@skillbadger.in)
